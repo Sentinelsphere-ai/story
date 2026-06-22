@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Run a Paid Online Survey Study for Under $50 — Step-by-Step (2026)</title>
+<meta name="description" content="A practical, step-by-step guide to planning, launching, and budgeting a real paid survey study in 2026 — including a live cost calculator so you know what your study will actually cost before you launch it.">
+<meta name="author" content="SentinelSphere Team">
+<meta property="og:title" content="How to Run a Paid Online Survey Study for Under $50 — Step-by-Step (2026)">
+<meta property="og:description" content="Plan your sample, write your screener, set your budget, and launch — with a live calculator that shows the real cost before you start.">
+<meta property="og:type" content="article">
+<link rel="canonical" href="https://sentinelsphere-ai.com/blog/how-to-run-a-paid-survey-study-under-50-dollars">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HowTo",
+  "name": "How to run a paid online survey study for under $50",
+  "step": [
+    { "@type": "HowToStep", "name": "Define your research question and sample size", "text": "Write the exact decision your study needs to inform, then size your sample to that decision, not to a round number." },
+    { "@type": "HowToStep", "name": "Draft the survey", "text": "Write or AI-draft your questions, keeping the survey short enough to finish in under 10 minutes." },
+    { "@type": "HowToStep", "name": "Add screening questions and quotas", "text": "Filter out respondents who don't match your target audience before they reach your main questions." },
+    { "@type": "HowToStep", "name": "Choose your distribution method", "text": "Decide between a public link, unique emailed links, or a verified-participant panel based on how much you need to control who responds." },
+    { "@type": "HowToStep", "name": "Set your budget and incentive", "text": "Decide what to pay each respondent and estimate total cost before launch using a calculator or spreadsheet." },
+    { "@type": "HowToStep", "name": "Launch and monitor in real time", "text": "Watch the response dashboard, approve or reject submissions, and pause early if quality looks off." },
+    { "@type": "HowToStep", "name": "Export and report", "text": "Pull a clean export and write up findings while the study's context is still fresh." }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How much does it cost to run a paid survey study?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It depends mostly on participant incentives and how many unique distribution emails or AI-drafting credits you use beyond a platform's free allowance. A small pilot study of 50 to 100 responses, distributed through a free or low-cost survey plan, can often be run for well under fifty dollars in platform fees, separate from whatever you pay participants."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I find verified survey participants online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Options include posting a public link where your target audience already gathers, sending unique tracked links to a list you control, using a dedicated participant marketplace, or using a survey platform with a built-in verified-participant network so you don't need a separate recruitment tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long should a survey take to complete?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Most researchers aim for under 10 minutes of respondent time. Completion rates drop sharply past that point, and longer surveys typically require paying a higher incentive to maintain data quality."
+      }
+    }
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,500&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#ECEAE1; --paper-raised:#F5F3EB; --ink:#16202C; --ink-soft:#4A5566;
+    --line:#C9C4B5; --verified:#1B7A5E; --verified-soft:#E3EEE8;
+    --flag:#9C3F2B; --flag-soft:#F3E6E1;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:'Inter',sans-serif;line-height:1.6;
+    background-image:radial-gradient(circle, rgba(22,32,44,0.05) 1px, transparent 1px); background-size:22px 22px;}
+  .wrap{max-width:760px;margin:0 auto;padding:0 24px;}
+  .wrap-wide{max-width:980px;margin:0 auto;padding:0 24px;}
+  a{color:var(--verified);text-decoration-thickness:1px;}
+  a:hover{color:var(--ink);}
+  a:focus-visible, button:focus-visible, input:focus-visible{outline:3px solid var(--ink);outline-offset:2px;}
+  h1,h2,h3{font-family:'Source Serif 4',serif;font-weight:700;color:var(--ink);line-height:1.15;margin:0;}
+  .mono{font-family:'IBM Plex Mono',monospace;}
+
+  header.masthead{border-bottom:1px solid var(--line);padding:18px 0;}
+  .masthead-row{display:flex;justify-content:space-between;align-items:center;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:0.06em;text-transform:uppercase;color:var(--ink-soft);}
+
+  .hero{padding:60px 0 36px;border-bottom:1px solid var(--line);}
+  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--verified);margin-bottom:18px;display:flex;align-items:center;gap:10px;}
+  .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--verified);display:inline-block;}
+  .hero h1{font-size:clamp(28px,4.6vw,44px);max-width:19ch;}
+  .hero h1 em{font-style:italic;color:var(--verified);}
+  .hero .dek{margin-top:20px;font-size:18px;color:var(--ink-soft);max-width:58ch;}
+
+  .disclosure{margin-top:28px;background:var(--paper-raised);border:1px solid var(--line);border-left:4px solid var(--verified);padding:18px 20px;font-size:15px;border-radius:2px;}
+  .disclosure strong{font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:0.04em;text-transform:uppercase;color:var(--verified);display:block;margin-bottom:6px;}
+
+  .cta-row{display:flex;gap:14px;margin-top:26px;flex-wrap:wrap;}
+  .btn{font-family:'IBM Plex Mono',monospace;font-size:13.5px;letter-spacing:0.02em;padding:13px 20px;border-radius:3px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);transition:transform .12s ease;cursor:pointer;}
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--ink);color:var(--paper);}
+  .btn-primary:hover{color:var(--paper);background:var(--verified);border-color:var(--verified);}
+  .btn-ghost{background:transparent;color:var(--ink);}
+
+  section{padding:46px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .section-label{font-family:'IBM Plex Mono',monospace;font-size:12.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:10px;}
+  h2{font-size:clamp(23px,3.2vw,30px);margin-bottom:16px;}
+  p{margin:0 0 16px;}
+  .lede{font-size:17.5px;color:var(--ink-soft);max-width:60ch;}
+
+  /* ===== CALCULATOR ===== */
+  .calc{background:var(--paper-raised);border:1px solid var(--line);border-radius:6px;padding:28px;margin-top:24px;}
+  .calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:20px;}
+  @media (max-width:680px){.calc-grid{grid-template-columns:1fr;}}
+  .calc-field{margin-bottom:20px;}
+  .calc-field label{display:flex;justify-content:space-between;font-family:'IBM Plex Mono',monospace;font-size:13px;color:var(--ink-soft);margin-bottom:8px;}
+  .calc-field label span.val{color:var(--verified);font-weight:600;}
+  .calc-field input[type=range]{width:100%;accent-color:var(--verified);}
+  .calc-results{display:flex;flex-direction:column;gap:10px;}
+  .calc-plan{display:flex;justify-content:space-between;align-items:baseline;border:1px solid var(--line);border-radius:4px;padding:14px 16px;background:var(--paper);}
+  .calc-plan.best{border-color:var(--verified);background:var(--verified-soft);}
+  .calc-plan .plan-name{font-family:'Source Serif 4',serif;font-size:16px;}
+  .calc-plan .plan-price{font-family:'IBM Plex Mono',monospace;font-size:18px;font-weight:600;}
+  .calc-plan .plan-tag{font-family:'IBM Plex Mono',monospace;font-size:10.5px;text-transform:uppercase;letter-spacing:0.05em;color:var(--verified);}
+  .calc-note{font-size:12.5px;color:var(--ink-soft);margin-top:14px;}
+
+  /* ===== STEPS ===== */
+  .steps{margin-top:24px;position:relative;}
+  .step{display:grid;grid-template-columns:48px 1fr;gap:18px;padding-bottom:32px;position:relative;}
+  .step:last-child{padding-bottom:0;}
+  .step::before{ /* connecting line */
+    content:"";position:absolute;left:23px;top:48px;bottom:0;width:1px;background:var(--line);
+  }
+  .step:last-child::before{display:none;}
+  .step-num{
+    width:48px;height:48px;border-radius:50%;border:1.5px solid var(--verified);
+    display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;
+    font-weight:600;color:var(--verified);background:var(--paper-raised);flex-shrink:0;z-index:1;
+  }
+  .step-body h3{font-size:19px;margin-bottom:6px;}
+  .step-body p{font-size:15px;color:var(--ink-soft);margin-bottom:8px;}
+  .step-tip{font-size:13.5px;background:var(--verified-soft);border-left:3px solid var(--verified);padding:8px 12px;border-radius:2px;color:var(--ink);}
+
+  /* ===== MISTAKES ===== */
+  .mistake-list{margin-top:20px;display:flex;flex-direction:column;gap:12px;}
+  .mistake{display:flex;gap:12px;border:1px solid var(--line);background:var(--paper-raised);border-radius:4px;padding:14px 16px;}
+  .mistake .x{font-family:'IBM Plex Mono',monospace;color:var(--flag);font-weight:700;flex-shrink:0;}
+  .mistake p{margin:0;font-size:14.5px;color:var(--ink-soft);}
+  .mistake strong{color:var(--ink);}
+
+  /* ===== CHECKLIST ===== */
+  .checklist{margin-top:24px;background:var(--paper-raised);border:1px solid var(--line);border-radius:6px;padding:8px 24px;}
+  .check-row{display:flex;align-items:flex-start;gap:12px;padding:14px 0;border-bottom:1px dashed var(--line);}
+  .check-row:last-child{border-bottom:none;}
+  .check-row input[type=checkbox]{margin-top:3px;width:18px;height:18px;accent-color:var(--verified);flex-shrink:0;}
+  .check-row label{font-size:14.5px;cursor:pointer;}
+  .check-row input:checked + label{color:var(--ink-soft);text-decoration:line-through;}
+
+  /* ===== FAQ ===== */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item summary{cursor:pointer;padding:18px 0;font-family:'Source Serif 4',serif;font-size:17.5px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;}
+  .faq-item summary::-webkit-details-marker{display:none;}
+  .faq-item summary::after{content:"+";font-family:'IBM Plex Mono',monospace;color:var(--verified);font-size:20px;}
+  .faq-item[open] summary::after{content:"–";}
+  .faq-item p{padding-bottom:18px;color:var(--ink-soft);font-size:15px;max-width:62ch;}
+
+  .final-cta{background:var(--ink);color:var(--paper);border-radius:6px;padding:40px 32px;text-align:center;}
+  .final-cta h2{color:var(--paper);font-size:clamp(23px,3.2vw,28px);}
+  .final-cta p{color:#C9C4B5;max-width:48ch;margin:14px auto 26px;}
+  .final-cta .cta-row{justify-content:center;}
+  .final-cta .btn-primary{background:var(--verified);border-color:var(--verified);}
+  .final-cta .btn-ghost{color:var(--paper);border-color:#566070;}
+  .final-cta .btn-ghost:hover{border-color:var(--paper);}
+
+  footer{padding:36px 0 60px;font-size:13px;color:var(--ink-soft);}
+  footer .links a{margin-right:18px;font-family:'IBM Plex Mono',monospace;font-size:12.5px;}
+  footer .fine{margin-top:18px;max-width:64ch;}
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="wrap-wide masthead-row">
+    <span>SentinelSphere Field Guides</span>
+    <span>Updated June 21, 2026</span>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">How-to guide · Research operations · 8 min read</div>
+    <h1>How to run a paid survey study for under <em>$50</em> in platform fees</h1>
+    <p class="dek">A real, step-by-step walkthrough — from defining your research question to exporting clean data — plus a live calculator so you know the cost before you launch anything.</p>
+
+    <div class="disclosure">
+      <strong>Who's writing this</strong>
+      We're the team behind SentinelSphere, so the calculator below uses our own published rates as the worked example. The planning steps apply no matter which platform you use.
+    </div>
+
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://sentinelsphere-ai.com/plans">See pricing →</a>
+      <a class="btn btn-ghost" href="https://sentinelsphere-ai.com/researcher-signup">Start a free study</a>
+    </div>
+  </section>
+
+  <!-- CALCULATOR -->
+  <section>
+    <div class="section-label">Before you plan anything</div>
+    <h2>What will your study actually cost?</h2>
+    <p class="lede">Move the sliders to roughly match your study, and see what it costs on each plan tier — before you write a single question.</p>
+
+    <div class="calc">
+      <div class="calc-grid">
+        <div class="calc-inputs">
+          <div class="calc-field">
+            <label for="emails">Unique-link emails to send <span class="val" id="emailsVal">100</span></label>
+            <input type="range" id="emails" min="0" max="2000" step="10" value="100">
+          </div>
+          <div class="calc-field">
+            <label for="ai">AI survey drafts this month <span class="val" id="aiVal">5</span></label>
+            <input type="range" id="ai" min="0" max="200" step="1" value="5">
+          </div>
+          <div class="calc-field">
+            <label for="api">API calls needed <span class="val" id="apiVal">0</span></label>
+            <input type="range" id="api" min="0" max="200" step="1" value="0">
+          </div>
+        </div>
+        <div class="calc-results" id="calcResults">
+          <!-- filled by JS -->
+        </div>
+      </div>
+      <p class="calc-note">Based on SentinelSphere's published rates: Free includes 4 AI drafts/mo; Pro ($10/mo) includes 15 AI drafts, 200 emails, 10 API calls; Premium ($50/mo) includes 100 AI drafts, 1,000 emails, 100 API calls. Usage beyond each plan's allowance is billed at $0.01 per AI draft, $0.01 per email, and $0.10 per API call. Figures exclude whatever incentive you choose to pay participants directly.</p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section>
+    <div class="section-label">The walkthrough</div>
+    <h2>7 steps from idea to clean data</h2>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-body">
+          <h3>Define your research question and sample size</h3>
+          <p>Write down the exact decision this study needs to inform — not a topic, a decision. "Should we ship the redesign or keep testing?" sizes a study very differently than "what do people think of our brand."</p>
+          <div class="step-tip">Tip: size your sample to the smallest group that would change your decision, not to a round number like 100 or 1,000.</div>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-body">
+          <h3>Draft the survey</h3>
+          <p>Write your own questions or describe the study to an AI drafting tool and edit from there. Either way, keep total completion time under 10 minutes — completion rates drop fast past that point.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-body">
+          <h3>Add screening questions and quotas</h3>
+          <p>Put 1–2 screening questions at the very start to filter out people who don't match your target audience, and set quotas if you need a specific mix (e.g. by age band or usage frequency).</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-body">
+          <h3>Choose your distribution method</h3>
+          <p>A public link is fastest if you already have an audience (newsletter, community, customer base). Unique emailed links let you track exactly who responded. A verified-participant network is the move when you need a specific, paid sample fast and don't have your own list.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">5</div>
+        <div class="step-body">
+          <h3>Set your budget and incentive</h3>
+          <p>Decide what you'll pay each respondent for their time before launch, and run the numbers through a calculator like the one above so the platform-fee side of the budget isn't a surprise.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">6</div>
+        <div class="step-body">
+          <h3>Launch and monitor in real time</h3>
+          <p>Watch the first 10–20 responses closely. If completion times look suspiciously fast or open-text answers look generic, pause and tighten your screener before spending the rest of your budget.</p>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="step-num">7</div>
+        <div class="step-body">
+          <h3>Export and report</h3>
+          <p>Pull a clean CSV or PDF export and write up findings while the context is still fresh. If you're on a plan with temporary storage, export before any idle-period cleanup window closes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISTAKES -->
+  <section>
+    <div class="section-label">Where budgets actually go wrong</div>
+    <h2>5 mistakes that blow up a survey budget</h2>
+    <div class="mistake-list">
+      <div class="mistake"><span class="x">✕</span><p><strong>Skipping the screener.</strong> Paying full incentive to respondents who don't match your target audience wastes the largest line item in most study budgets.</p></div>
+      <div class="mistake"><span class="x">✕</span><p><strong>No quotas on a broad panel.</strong> Without quotas, broad recruitment tends to over-represent whoever is most available, not whoever you actually need.</p></div>
+      <div class="mistake"><span class="x">✕</span><p><strong>Forgetting to export before cancelling.</strong> Confirm your platform's data-retention window and export everything before any plan downgrade or cancellation.</p></div>
+      <div class="mistake"><span class="x">✕</span><p><strong>Treating "free" as "fast."</strong> Free tiers with no real participant network mean you're sourcing every respondent yourself — fine for a list you own, slow for anything else.</p></div>
+      <div class="mistake"><span class="x">✕</span><p><strong>Launching with a 20-question survey.</strong> Every question past the 10-minute mark increases drop-off and pushes up the incentive needed to keep completion rates healthy.</p></div>
+    </div>
+  </section>
+
+  <!-- CHECKLIST -->
+  <section>
+    <div class="section-label">Before you hit launch</div>
+    <h2>Pre-launch checklist</h2>
+    <p class="lede">Check these off as you go. Nothing here saves or syncs — it's just for this session.</p>
+    <div class="checklist" id="checklist">
+      <div class="check-row"><input type="checkbox" id="c1"><label for="c1">Research question written as a decision, not a topic</label></div>
+      <div class="check-row"><input type="checkbox" id="c2"><label for="c2">Sample size matched to that decision</label></div>
+      <div class="check-row"><input type="checkbox" id="c3"><label for="c3">Survey tested end-to-end by someone outside the project</label></div>
+      <div class="check-row"><input type="checkbox" id="c4"><label for="c4">Screening questions placed before main questions</label></div>
+      <div class="check-row"><input type="checkbox" id="c5"><label for="c5">Quotas set, if a specific respondent mix matters</label></div>
+      <div class="check-row"><input type="checkbox" id="c6"><label for="c6">Incentive amount decided and budgeted</label></div>
+      <div class="check-row"><input type="checkbox" id="c7"><label for="c7">Distribution method chosen (link, email, or panel)</label></div>
+      <div class="check-row"><input type="checkbox" id="c8"><label for="c8">Export plan confirmed before launch</label></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="section-label">Frequently asked</div>
+    <h2>Quick answers</h2>
+    <details class="faq-item" open>
+      <summary>How much does it cost to run a paid survey study?</summary>
+      <p>Platform fees for a small pilot (50–100 responses) can often stay under $50 on a free or low-cost plan. The bigger variable is usually the participant incentive you choose to pay, which is separate from any platform fee.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How do I find verified survey participants online?</summary>
+      <p>You can post a public link where your audience already gathers, send unique tracked links to a list you control, use a dedicated participant marketplace, or use a survey platform with a built-in verified-participant network so recruitment and survey-building happen in one place.</p>
+    </details>
+    <details class="faq-item">
+      <summary>How long should a survey take to complete?</summary>
+      <p>Aim for under 10 minutes. Completion rates fall off sharply beyond that, and longer surveys usually need a higher incentive to keep response quality up.</p>
+    </details>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section style="border-bottom:none;">
+    <div class="final-cta">
+      <h2>Run the numbers, then run the study</h2>
+      <p>Start free, test the calculator against a real study, and upgrade only if you actually need to.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://sentinelsphere-ai.com/researcher-signup">Start free →</a>
+        <a class="btn btn-ghost" href="https://sentinelsphere-ai.com/plans">View pricing →</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <div class="links">
+    <a href="https://sentinelsphere-ai.com/plans">Pricing</a>
+    <a href="https://sentinelsphere-ai.com/researcher-signup">Researcher signup</a>
+  </div>
+  <p class="fine">Published by the SentinelSphere team. Cost estimates reflect SentinelSphere's published rates as of June 2026 and exclude participant incentives, which researchers set themselves. Confirm current pricing on the live pricing page before budgeting a real study.</p>
+</footer>
+
+<script>
+(function(){
+  var emailsEl = document.getElementById('emails');
+  var aiEl = document.getElementById('ai');
+  var apiEl = document.getElementById('api');
+  var emailsVal = document.getElementById('emailsVal');
+  var aiVal = document.getElementById('aiVal');
+  var apiVal = document.getElementById('apiVal');
+  var results = document.getElementById('calcResults');
+
+  var plans = [
+    { name: 'Free', base: 0, ai: 4, emails: 0, api: 0 },
+    { name: 'Pro', base: 10, ai: 15, emails: 200, api: 10 },
+    { name: 'Premium', base: 50, ai: 100, emails: 1000, api: 100 }
+  ];
+
+  function cost(plan, emails, ai, api){
+    var c = plan.base;
+    c += Math.max(0, emails - plan.emails) * 0.01;
+    c += Math.max(0, ai - plan.ai) * 0.01;
+    c += Math.max(0, api - plan.api) * 0.10;
+    return c;
+  }
+
+  function render(){
+    var emails = parseInt(emailsEl.value, 10);
+    var ai = parseInt(aiEl.value, 10);
+    var api = parseInt(apiEl.value, 10);
+    emailsVal.textContent = emails;
+    aiVal.textContent = ai;
+    apiVal.textContent = api;
+
+    var costs = plans.map(function(p){ return { plan: p, total: cost(p, emails, ai, api) }; });
+    var min = Math.min.apply(null, costs.map(function(c){ return c.total; }));
+
+    results.innerHTML = '';
+    costs.forEach(function(c){
+      var row = document.createElement('div');
+      row.className = 'calc-plan' + (c.total === min ? ' best' : '');
+      row.innerHTML =
+        '<div><div class="plan-name">' + c.plan.name + '</div>' +
+        (c.total === min ? '<div class="plan-tag">Cheapest for this study</div>' : '') +
+        '</div><div class="plan-price">$' + c.total.toFixed(2) + '/mo</div>';
+      results.appendChild(row);
+    });
+  }
+
+  [emailsEl, aiEl, apiEl].forEach(function(el){ el.addEventListener('input', render); });
+  render();
+})();
+</script>
+
+</body>
+</html>
